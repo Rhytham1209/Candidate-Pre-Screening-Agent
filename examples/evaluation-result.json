@@ -1,0 +1,19 @@
+{
+  "screening_ref": "demo-screening-001",
+  "verdict": "needs_human_review",
+  "interview_score": 76,
+  "score_band": "good",
+  "question_results": [
+    {
+      "question_id": "q-001",
+      "answer_status": "answered",
+      "validation_type": "skill_rubric",
+      "advisory_grade": "moderate",
+      "evidence": "Fictional paraphrase of the candidate response."
+    }
+  ],
+  "review_reasons": [
+    "A human reviewer should verify role-specific evidence."
+  ],
+  "notice": "Fictional sample only. Not a hiring decision or production API response."
+}

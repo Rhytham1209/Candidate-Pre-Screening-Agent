@@ -1,0 +1,26 @@
+{
+  "screening_ref": "demo-screening-001",
+  "status": "completed",
+  "match_assessment": {
+    "score": 82,
+    "source": "illustrative_matching_service",
+    "decision": "eligible_for_interview"
+  },
+  "interview": {
+    "channel": "voice",
+    "outcome": "completed",
+    "question_coverage": {
+      "asked": 8,
+      "total": 9
+    }
+  },
+  "evaluation": {
+    "score": 76,
+    "band": "good",
+    "recommendation": "manual_review",
+    "reasons": [
+      "One answer requires additional human assessment"
+    ]
+  },
+  "notice": "Fictional sample only; not a production API response or actual candidate record."
+}

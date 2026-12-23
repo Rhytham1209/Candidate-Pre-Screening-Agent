@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+private/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Editors and build artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+dist/
+build/
+*.egg-info/
+coverage/
+htmlcov/

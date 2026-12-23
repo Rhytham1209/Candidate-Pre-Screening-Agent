@@ -1,0 +1,17 @@
+{
+  "screening_ref": "demo-screening-001",
+  "questions": [
+    {
+      "id": "q-001",
+      "category": "technical_skill",
+      "question": "Describe how you would design a reliable REST API.",
+      "rubric": {
+        "strong": "Explains validation, error handling, observability, and versioning.",
+        "moderate": "Covers core API design with limited operational detail.",
+        "weak": "Provides an unclear or unsupported explanation."
+      },
+      "compliance_status": "checked"
+    }
+  ],
+  "notice": "Fictional sample question and rubric."
+}
